@@ -25,4 +25,5 @@ WoWmapper uses OpenProcess and ReadProcessMemory API calls to access information
 - Lightbar color by class
 - Reset cursor position when leaving mouselook
 - Application theme by class
+
 As you can see, the features provided fall well below the threshold for any kind of automation of gameplay and should be safe to use.
