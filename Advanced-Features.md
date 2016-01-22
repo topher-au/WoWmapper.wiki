@@ -1,5 +1,3 @@
-## Advanced Features
-
 WoWmapper includes some extra features that use passive memory reading to obtain some basic information about your character. This information is used to provide haptic feedback such as controller vibration and lightbar controls.
 
 Before activating Advanced Features, you should be aware of the risks associated with this kind of interaction with the game.
